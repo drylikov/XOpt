@@ -102,4 +102,4 @@ xopt_help:
 
 ## License
 
-MIT © Denis Rylikov
+[MIT](./LICENSE) © [Denis Rylikov](https://github.com/drylikov)
