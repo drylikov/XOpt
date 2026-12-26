@@ -65,7 +65,7 @@ int main(int argc, const char **argv) {
 
 	/* setup defaults */
 	config.someInt = 0;
-	config.someDouble = 0.0f;
+	config.someFloat = 0.0f;
 	config.someDouble = 0.0;
 	config.help = 0;
 
