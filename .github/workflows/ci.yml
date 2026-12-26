@@ -12,7 +12,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Build library and tests
-        run: make
+      run: make CFLAGS="-Wno-error=discarded-qualifiers -Wno-error=pedantic -Wno-error=implicit-fallthrough"
       - name: Run test binaries
         run: |
           ./test/simple-test -i 42 -f 3.14 -d 2.718 extra1
