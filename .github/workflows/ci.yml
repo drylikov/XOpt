@@ -1,0 +1,18 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build library and tests
+        run: make
+      - name: Run test binaries
+        run: |
+          ./test/simple-test -i 42 -f 3.14 -d 2.718 extra1
+          ./test/macro-test -i 42 -f 3.14 -d 2.718 extra1
