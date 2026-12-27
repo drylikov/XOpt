@@ -3,7 +3,6 @@
 
 [![CI](https://github.com/drylikov/XOpt/actions/workflows/ci.yml/badge.svg)](https://github.com/drylikov/XOpt/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-![C89](https://img.shields.io/badge/C-C89-blue?logo=c&logoColor=white)
 ![Platform](https://img.shields.io/badge/platform-Linux%20%7C%20macOS%20%7C%20Windows-lightgrey)
 
 
